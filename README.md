@@ -34,4 +34,4 @@ Powered by **Meta Llama 3** models via the ultra-fast **Groq API**, the system e
 
 ---
 
-This project is licensed under the MIT License.
+
